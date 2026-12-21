@@ -1,0 +1,13 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OPrivEsc
+Comment=Local privilege-escalation enumerator (audit only — LinPEAS-style)
+Exec=OPrivEsc
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OForensics;
+Keywords=OPrivEsc;owlsec;security;privesc;enumeration;forensics;linpeas;suid;sudo;
+StartupNotify=true

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oprivesc"
+version = "1.0"
+description = "Local privilege-escalation enumerator — read-only audit of system/kernel (offline CVE version-range hints), SUID/SGID with GTFOBins-like cross-reference and getcap capabilities, sudo rights, writable sensitive files, cron & systemd timers, a masked credentials hunt, root processes with writable binaries and NFS/mount issues, scored with TXT/MD/JSON/CSV export and a CI gate; never escalates or modifies the system"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0" }
+authors = [{ name = "khaled.s.haddad" }]
+keywords = ["privilege-escalation", "privesc", "linux", "suid", "sudo", "gtfobins", "enumeration", "pentest", "owlsec"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: System :: Systems Administration",
+]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+OPrivEsc = "oprivesc.entry_point:main"
+
+[tool.setuptools]
+packages = ["oprivesc"]
