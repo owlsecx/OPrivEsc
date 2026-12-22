@@ -8,7 +8,7 @@ version = "1.0"
 description = "Local privilege-escalation enumerator — read-only audit of system/kernel (offline CVE version-range hints), SUID/SGID with GTFOBins-like cross-reference and getcap capabilities, sudo rights, writable sensitive files, cron & systemd timers, a masked credentials hunt, root processes with writable binaries and NFS/mount issues, scored with TXT/MD/JSON/CSV export and a CI gate; never escalates or modifies the system"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-3.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["privilege-escalation", "privesc", "linux", "suid", "sudo", "gtfobins", "enumeration", "pentest", "owlsec"]
 classifiers = [
